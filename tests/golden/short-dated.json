@@ -1,0 +1,89 @@
+{
+  "shortages": [
+    {
+      "facility": "hilltop",
+      "medicine": "amox",
+      "days_until_stockout": 8.66,
+      "projected_stockout_date": "2027-01-23",
+      "status": "at_emergency_order_point",
+      "quantity_needed": 22
+    }
+  ],
+  "target": {
+    "amc": 11.413,
+    "estimated_stock_today": 3.2935,
+    "expected_resupply_date": "2027-03-08"
+  },
+  "donors": {
+    "store": {
+      "surplus": 51,
+      "borrowing": 0,
+      "short_dated": 0
+    },
+    "market": {
+      "surplus": 50,
+      "borrowing": 61,
+      "short_dated": 120
+    },
+    "valley": {
+      "surplus": 0,
+      "borrowing": 14,
+      "short_dated": 0
+    },
+    "mine_road": {
+      "surplus": 0,
+      "borrowing": 11,
+      "short_dated": 0
+    }
+  },
+  "in_time_options": [
+    {
+      "id": "district_vehicle:store>hilltop:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 42.0
+    },
+    {
+      "id": "district_vehicle:store>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 42.0
+    },
+    {
+      "id": "district_vehicle:market>hilltop:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 50.4
+    },
+    {
+      "id": "district_vehicle:market>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 50.4
+    },
+    {
+      "id": "district_vehicle:valley>hilltop:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 57.4
+    },
+    {
+      "id": "district_vehicle:valley>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 57.4
+    },
+    {
+      "id": "district_vehicle:mine_road>hilltop:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 66.5
+    },
+    {
+      "id": "district_vehicle:mine_road>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 66.5
+    }
+  ]
+}

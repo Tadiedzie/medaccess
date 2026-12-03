@@ -1,0 +1,7 @@
+id,name,kind,catchment,source
+store,District store (District Hospital),store,0,illustrative
+market,Market Clinic,clinic,9000,illustrative
+mine_road,Mine Road Clinic,clinic,8000,illustrative
+hilltop,Hilltop Clinic,clinic,4000,illustrative
+valley,Valley Clinic,clinic,5000,illustrative
+river_crossing,River Crossing Clinic,clinic,3000,illustrative

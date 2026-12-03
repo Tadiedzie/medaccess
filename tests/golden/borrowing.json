@@ -1,0 +1,67 @@
+{
+  "shortages": [
+    {
+      "facility": "mine_road",
+      "medicine": "metf",
+      "days_until_stockout": 14.39,
+      "projected_stockout_date": "2027-01-29",
+      "status": "at_emergency_order_point",
+      "quantity_needed": 41
+    }
+  ],
+  "target": {
+    "amc": 23.4783,
+    "estimated_stock_today": 11.2609,
+    "expected_resupply_date": "2027-03-08"
+  },
+  "donors": {
+    "market": {
+      "surplus": 0,
+      "borrowing": 50,
+      "short_dated": 0
+    },
+    "valley": {
+      "surplus": 0,
+      "borrowing": 14,
+      "short_dated": 0
+    }
+  },
+  "in_time_options": [
+    {
+      "id": "public_transport:market>mine_road:2027-01-16",
+      "lead_time_days": 1,
+      "reliability": 0.9,
+      "cost_usd": 4.8
+    },
+    {
+      "id": "district_vehicle:market>mine_road:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 30.45
+    },
+    {
+      "id": "district_vehicle:market>mine_road:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 30.45
+    },
+    {
+      "id": "public_transport:valley>mine_road:2027-01-16",
+      "lead_time_days": 1,
+      "reliability": 0.9,
+      "cost_usd": 6.84
+    },
+    {
+      "id": "district_vehicle:valley>mine_road:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 39.9
+    },
+    {
+      "id": "district_vehicle:valley>mine_road:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 39.9
+    }
+  ]
+}

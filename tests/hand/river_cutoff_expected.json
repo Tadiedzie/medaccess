@@ -1,0 +1,306 @@
+{
+  "target": {
+    "amc": 14.6739,
+    "daily_rate": 0.4891,
+    "days_since_reading": 15,
+    "estimated_stock_today": 4.663,
+    "days_until_stockout": 9.5333,
+    "projected_stockout_date": "2027-01-24",
+    "expected_resupply_date": "2027-03-08",
+    "is_projected_stockout": true,
+    "months_of_stock": 0.3178,
+    "status": "at_emergency_order_point",
+    "quantity_needed": 28
+  },
+  "projected_stockouts": [
+    {
+      "facility": "river_crossing",
+      "medicine": "ors",
+      "days_until_stockout": 9.53,
+      "projected_stockout_date": "2027-01-24",
+      "status": "at_emergency_order_point"
+    }
+  ],
+  "ors_donors_for_river_crossing": {
+    "store": {
+      "estimated_stock_today": 86.0,
+      "max_level": null,
+      "min_level": null,
+      "surplus": 86,
+      "keep_level": null,
+      "borrowing": 0
+    },
+    "market": {
+      "estimated_stock_today": 351.9891,
+      "max_level": 308.1522,
+      "min_level": 176.087,
+      "surplus": 43,
+      "keep_level": 176.087,
+      "borrowing": 132
+    },
+    "mine_road": {
+      "estimated_stock_today": 179.1087,
+      "max_level": 278.4783,
+      "min_level": 159.1304,
+      "surplus": 0,
+      "keep_level": 159.1304,
+      "borrowing": 19
+    },
+    "hilltop": {
+      "estimated_stock_today": 84.4022,
+      "max_level": 148.3696,
+      "min_level": 84.7826,
+      "surplus": 0,
+      "keep_level": 84.7826,
+      "borrowing": 0
+    },
+    "valley": {
+      "estimated_stock_today": 218.0978,
+      "max_level": 166.6304,
+      "min_level": 95.2174,
+      "surplus": 51,
+      "keep_level": 95.2174,
+      "borrowing": 71
+    }
+  },
+  "options_valley_to_river_crossing_ors_28": [
+    {
+      "mode": "public_transport",
+      "departure": "2027-01-16",
+      "possible": false,
+      "reason": "no route: no road this mode can use",
+      "reasons": [
+        "no route: no road this mode can use"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.9,
+      "in_time": null,
+      "reason_contains": "no route"
+    },
+    {
+      "mode": "informal",
+      "departure": "2027-01-16",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "valley",
+        "river_crossing"
+      ],
+      "km": 8.0,
+      "loop_km": 8.0,
+      "hours": 1.5,
+      "arrival": "2027-01-16",
+      "lead_time_days": 1,
+      "cost_usd": 5.0,
+      "reliability": 0.6,
+      "in_time": true,
+      "reason_contains": null
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-01-19",
+      "departure": "2027-01-19",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-02",
+      "departure": "2027-02-02",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-16",
+      "departure": "2027-02-16",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "unplanned",
+      "departure": "2027-01-17",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.5,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    }
+  ],
+  "options_store_to_river_crossing_ors_28": [
+    {
+      "mode": "public_transport",
+      "departure": "2027-01-16",
+      "possible": false,
+      "reason": "no route: no road this mode can use",
+      "reasons": [
+        "no route: no road this mode can use"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.9,
+      "in_time": null,
+      "reason_contains": "no route"
+    },
+    {
+      "mode": "informal",
+      "departure": "2027-01-16",
+      "possible": false,
+      "reason": "route is 28 km, over the informal limit of 15 km",
+      "reasons": [
+        "route is 28 km, over the informal limit of 15 km"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "limit"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-01-19",
+      "departure": "2027-01-19",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-02",
+      "departure": "2027-02-02",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-16",
+      "departure": "2027-02-16",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "unplanned",
+      "departure": "2027-01-17",
+      "possible": false,
+      "reason": "seasonal track closed in the rains",
+      "reasons": [
+        "seasonal track closed in the rains"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.5,
+      "in_time": null,
+      "reason_contains": "seasonal track closed"
+    }
+  ]
+}

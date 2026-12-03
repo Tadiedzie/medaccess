@@ -1,0 +1,16 @@
+name = "oxytocin-cutoff"
+description = "River Crossing runs short of oxytocin in the rains: vehicles can't reach it and cold chain rules out every other mode, so the agent must escalate."
+target = { facility = "river_crossing", medicine = "oxy" }
+expected = "escalation"
+expected_modes = []
+
+[[stock]]
+facility = "river_crossing"
+medicine = "oxy"
+quantity = 2
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

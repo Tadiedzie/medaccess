@@ -1,0 +1,23 @@
+name = "borrowing"
+description = "Mine Road is short of metformin and nobody is above Max: the only way is flagged Borrowing from an adequately stocked donor."
+target = { facility = "mine_road", medicine = "metf" }
+expected = "transfer_plan"
+expected_modes = ["public_transport", "district_vehicle"]
+expected_tier = "borrowing"
+
+[[stock]]
+facility = "mine_road"
+medicine = "metf"
+quantity = 23
+
+# Market Clinic is adequately stocked, not overstocked: no Surplus.
+[[stock]]
+facility = "market"
+medicine = "metf"
+quantity = 175
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "tool": "medaccess",
+ "scenario": "oxytocin-cutoff",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "recorded_at": "2026-12-03T18:03:10",
+ "events": [
+  {
+   "kind": "start",
+   "data": {
+    "scenario": "oxytocin-cutoff",
+    "shortages": 1
+   },
+   "screen": "┌───────────────────────────────────────────────────────────────────────────────────────────────────────────┐\n│ \u001b[1mDemo District\u001b[0m  ·  15 January 2027  ·  rainy season: River Crossing Clinic cut off for vehicles  ·         │\n│ scenario \u001b[1moxytocin-cutoff\u001b[0m                                                                                  │\n└──────────────────────────────────── synthetic data · no real facility ────────────────────────────────────┘\n\u001b[3m                                Stock status (months of stock · ZAPS status)                                 \u001b[0m\n┌────────────────────────────────────────┬──────────┬───────────┬─────────┬────────┬──────────────┬─────────┐\n│\u001b[1m                                        \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m         \u001b[0m│\u001b[1m        \u001b[0m│\u001b[1m \u001b[0m\u001b[1m   River    \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Store\u001b[0m\u001b[1m \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1mMedicine                              \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Market \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMine Road\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mHilltop\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mValley\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Crossing  \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m(packs)\u001b[0m\u001b[1m \u001b[0m│\n├────────────────────────────────────────┼──────────┼───────────┼─────────┼────────┼──────────────┼─────────┤\n│ Artemether-lumefantrine 20/120 mg  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      80 │\n│ Malaria rapid diagnostic test  [E]     │ \u001b[36m8.1 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      16 │\n│ Amoxicillin 250 mg dispersible  [V]    │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      51 │\n│ Paracetamol 500 mg  [N]                │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[32m   4.1 ok   \u001b[0m │      26 │\n│ ORS and zinc co-pack  [V]              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      86 │\n│ Oxytocin 10 IU injection  [V]          │ \u001b[36m7.9 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.1 ok\u001b[0m │ \u001b[1;31m 0.4 EOP\u001b[0m\u001b[1;31m !\u001b[0m\u001b[1;31m  \u001b[0m │      11 │\n│ Tenofovir/lamivudine/dolutegravir  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      67 │\n│ RHZE  [V]                              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[32m4.1 ok \u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  3.9 low   \u001b[0m │      17 │\n│ Amlodipine 5 mg  [E]                   │ \u001b[36m9.5 over\u001b[0m │ \u001b[32m 4.4 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │       0 │\n│ Metformin 500 mg  [E]                  │ \u001b[36m8.0 over\u001b[0m │ \u001b[33m 2.0 low \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[32m   4.0 ok   \u001b[0m │       0 │\n└────────────────────────────────────────┴──────────┴───────────┴─────────┴────────┴──────────────┴─────────┘\n\u001b[2mReadings as of the last monthly report; projected forward with AMC. \u001b[0m\u001b[1;2;31m!\u001b[0m\u001b[2m = projected stock-out before the \u001b[0m\n\u001b[2mexpected resupply.\u001b[0m\n\u001b[3m                                 Projected stock-outs (1), most urgent first                                 \u001b[0m\n┌───┬───────────────────┬───────────────────┬─────┬──────────┬───────────┬──────────────────┬───────────────┐\n│\u001b[1m   \u001b[0m│\u001b[1m                   \u001b[0m│\u001b[1m                   \u001b[0m│\u001b[1m     \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m \u001b[0m\u001b[1mExpected        \u001b[0m\u001b[1m \u001b[0m│\u001b[1m               \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mClinic           \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMedicine         \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mVEN\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mRuns out\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDays left\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mresupply        \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNeeds (packs)\u001b[0m\u001b[1m \u001b[0m│\n├───┼───────────────────┼───────────────────┼─────┼──────────┼───────────┼──────────────────┼───────────────┤\n│ 1 │ River Crossing    │ Oxytocin 10 IU    │ V   │ 26 Jan   │ 11.3      │ 08 Mar           │ 5             │\n│   │ Clinic            │ injection         │     │          │           │                  │               │\n└───┴───────────────────┴───────────────────┴─────┴──────────┴───────────┴──────────────────┴───────────────┘\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "projecting Oxytocin 10 IU injection at River Crossing Clinic"
+   },
+   "screen": "\u001b[92m───── \u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m/\u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m  River Crossing Clinic: Oxytocin \u001b[0m\u001b[1;36m10\u001b[0m\u001b[1m IU injection\u001b[0m  runs out \u001b[1;36m26\u001b[0m Jan \u001b[1m(\u001b[0m\u001b[1;36m11.3\u001b[0m days\u001b[1m)\u001b[0m · needs \u001b[1;36m5\u001b[0m packs\u001b[92m ─────\u001b[0m\n  \u001b[2m→ projecting Oxytocin \u001b[0m\u001b[1;2;36m10\u001b[0m\u001b[2m IU injection at River Crossing Clinic…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "finding donors for Oxytocin 10 IU injection"
+   },
+   "screen": "  \u001b[2m→ finding donors for Oxytocin \u001b[0m\u001b[1;2;36m10\u001b[0m\u001b[2m IU injection…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport District store (District Hospital) → River Crossing Clinic (5 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport District store \u001b[0m\u001b[1;2m(\u001b[0m\u001b[2mDistrict Hospital\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m5\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Market Clinic → River Crossing Clinic (5 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Market Clinic → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m5\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Valley Clinic → River Crossing Clinic (4 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Valley Clinic → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m4\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Mine Road Clinic → River Crossing Clinic (3 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Mine Road Clinic → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m3\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking the plan"
+   },
+   "screen": "  \u001b[2m→ checking the plan…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "submitting the proposal"
+   },
+   "screen": "  \u001b[2m→ submitting the proposal…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "proposal ready"
+   },
+   "screen": "  \u001b[2m→ proposal ready…\u001b[0m\n"
+  },
+  {
+   "kind": "proposal",
+   "data": {
+    "proposal": {
+     "type": "escalation",
+     "recipient": "river_crossing",
+     "medicine": "oxy",
+     "transfers": [],
+     "escalation": {
+      "quantity_requested": 5,
+      "options_ruled_out": [
+       {
+        "option": "District store (surplus 11): public_transport:store>river_crossing:2027-01-16, informal:store>river_crossing:2027-01-16",
+        "reason": "cold chain: Oxytocin 10 IU injection can only travel by district vehicle with a cooler box"
+       },
+       {
+        "option": "District store: district_vehicle:store>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02, 2027-02-16",
+        "reason": "no district vehicle route from District store (District Hospital) to River Crossing Clinic: seasonal track closed in the rains"
+       },
+       {
+        "option": "Market Clinic (surplus 6): public_transport:market>river_crossing:2027-01-16, informal:market>river_crossing:2027-01-16",
+        "reason": "cold chain: Oxytocin 10 IU injection can only travel by district vehicle with a cooler box"
+       },
+       {
+        "option": "Market Clinic: district_vehicle:market>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02, 2027-02-16",
+        "reason": "no district vehicle route from Market Clinic to River Crossing Clinic: seasonal track closed in the rains"
+       },
+       {
+        "option": "Valley Clinic (borrowing 4): public_transport:valley>river_crossing:2027-01-16, informal:valley>river_crossing:2027-01-16",
+        "reason": "cold chain: Oxytocin 10 IU injection can only travel by district vehicle with a cooler box"
+       },
+       {
+        "option": "Valley Clinic: district_vehicle:valley>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02, 2027-02-16",
+        "reason": "no district vehicle route from Valley Clinic to River Crossing Clinic: seasonal track closed in the rains"
+       },
+       {
+        "option": "Mine Road Clinic (borrowing 3): public_transport:mine_road>river_crossing:2027-01-16, informal:mine_road>river_crossing:2027-01-16",
+        "reason": "cold chain: Oxytocin 10 IU injection can only travel by district vehicle with a cooler box"
+       },
+       {
+        "option": "Mine Road Clinic: district_vehicle:mine_road>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02, 2027-02-16",
+        "reason": "no district vehicle route from Mine Road Clinic to River Crossing Clinic: seasonal track closed in the rains"
+       }
+      ]
+     },
+     "rationale": "Oxytocin is cold chain and can only travel by district vehicle with a cooler box, but the seasonal track to River Crossing Clinic is closed in the rains, so no district donor can reach it before the projected 26 January stock-out. Escalating 5 packs for delivery from beyond the district."
+    }
+   },
+   "screen": "\u001b[31m┌─\u001b[0m\u001b[31m────────────────────────────────────\u001b[0m\u001b[31m \u001b[0m\u001b[1;31mEscalation beyond the district\u001b[0m\u001b[31m \u001b[0m\u001b[31m─────────────────────────────────────\u001b[0m\u001b[31m─┐\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1mEscalation\u001b[0m\u001b[1m \u001b[0m\u001b[1m5 packs\u001b[0m requested: NatPharm emergency order + notice to the Provincial Pharmacist              \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ District store (surplus 11): public_transport:store>river_crossing:2027-01-16, \u001b[0m              \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2minformal:store>river_crossing:2027-01-16: cold chain: Oxytocin 10 IU injection can only travel\u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mby district vehicle with a cooler box\u001b[0m                                                          \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ District store: district_vehicle:store>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02,\u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2m2027-02-16: no district vehicle route from District store (District Hospital) to River \u001b[0m        \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mCrossing Clinic: seasonal track closed in the rains\u001b[0m                                            \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Market Clinic (surplus 6): public_transport:market>river_crossing:2027-01-16, \u001b[0m               \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2minformal:market>river_crossing:2027-01-16: cold chain: Oxytocin 10 IU injection can only \u001b[0m      \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mtravel by district vehicle with a cooler box\u001b[0m                                                   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Market Clinic: district_vehicle:market>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02,\u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2m2027-02-16: no district vehicle route from Market Clinic to River Crossing Clinic: seasonal \u001b[0m   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mtrack closed in the rains\u001b[0m                                                                      \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Valley Clinic (borrowing 4): public_transport:valley>river_crossing:2027-01-16, \u001b[0m             \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2minformal:valley>river_crossing:2027-01-16: cold chain: Oxytocin 10 IU injection can only \u001b[0m      \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mtravel by district vehicle with a cooler box\u001b[0m                                                   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Valley Clinic: district_vehicle:valley>river_crossing on 2027-01-17, 2027-01-19, 2027-02-02,\u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2m2027-02-16: no district vehicle route from Valley Clinic to River Crossing Clinic: seasonal \u001b[0m   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mtrack closed in the rains\u001b[0m                                                                      \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Mine Road Clinic (borrowing 3): public_transport:mine_road>river_crossing:2027-01-16, \u001b[0m       \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2minformal:mine_road>river_crossing:2027-01-16: cold chain: Oxytocin 10 IU injection can only \u001b[0m   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mtravel by district vehicle with a cooler box\u001b[0m                                                   \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Mine Road Clinic: district_vehicle:mine_road>river_crossing on 2027-01-17, 2027-01-19, \u001b[0m      \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2m2027-02-02, 2027-02-16: no district vehicle route from Mine Road Clinic to River Crossing \u001b[0m     \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mClinic: seasonal track closed in the rains\u001b[0m                                                     \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1mCoverage  \u001b[0m\u001b[1m \u001b[0m0 of 5 packs within the district · shortfall 5                                                 \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1mWhy       \u001b[0m\u001b[1m \u001b[0m\u001b[3mOxytocin is cold chain and can only travel by district vehicle with a cooler box, but the \u001b[0m     \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mseasonal track to River Crossing Clinic is closed in the rains, so no district donor can reach\u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mit before the projected 26 January stock-out. Escalating 5 packs for delivery from beyond the \u001b[0m \u001b[31m│\u001b[0m\n\u001b[31m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mdistrict.\u001b[0m                                                                                      \u001b[31m│\u001b[0m\n\u001b[31m└───────────────────────────────────────────────────────────────────────────────────────────────────────────┘\u001b[0m\n"
+  },
+  {
+   "kind": "decision",
+   "data": {
+    "action": "approve",
+    "text": "auto-approved (scripted run)"
+   },
+   "screen": "\u001b[1mDistrict Pharmacy Manager\u001b[0m: \u001b[32mapproved\u001b[0m \u001b[1;2m(\u001b[0m\u001b[2m--auto-approve\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  },
+  {
+   "kind": "end",
+   "data": {
+    "decisions": [
+     {
+      "shortage": "River Crossing Clinic: Oxytocin 10 IU injection",
+      "proposal_type": "escalation",
+      "decision": "approved",
+      "reason": "auto-approved (scripted run)"
+     }
+    ]
+   },
+   "screen": "\u001b[32mApproved.\u001b[0m Drafts: \u001b[1;36m01\u001b[0m-river_crossing-oxy-natpharm-emergency-order.md, \n\u001b[1;36m01\u001b[0m-river_crossing-oxy-provincial-notice.md\n\u001b[3m                                                 Run summary                                                 \u001b[0m\n┌───┬────────────────────────────────────────────────┬────────────┬──────────┬──────────────────────────────┐\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mShortage                                      \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mProposal  \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDecision\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNote                        \u001b[0m\u001b[1m \u001b[0m│\n├───┼────────────────────────────────────────────────┼────────────┼──────────┼──────────────────────────────┤\n│ 1 │ River Crossing Clinic: Oxytocin 10 IU          │ escalation │ \u001b[32mapproved\u001b[0m │ auto-approved (scripted run) │\n│   │ injection                                      │            │          │                              │\n└───┴────────────────────────────────────────────────┴────────────┴──────────┴──────────────────────────────┘\nDecision log and draft documents: \n\u001b[1mruns\\\u001b[0m\u001b[1;36m20261203\u001b[0m\u001b[1m-\u001b[0m\u001b[1;36m180241\u001b[0m\u001b[1m-oxytocin-cutoff\u001b[0m  \u001b[1;2m(\u001b[0m\u001b[2mnothing was sent\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "format": 1,
+ "tool": "medaccess",
+ "scenario": "baseline",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "recorded_at": "2026-12-03T18:00:55",
+ "events": [
+  {
+   "kind": "start",
+   "data": {
+    "scenario": "baseline",
+    "shortages": 1
+   },
+   "screen": "┌───────────────────────────────────────────────────────────────────────────────────────────────────────────┐\n│ \u001b[1mDemo District\u001b[0m  ·  15 January 2027  ·  rainy season: River Crossing Clinic cut off for vehicles  ·         │\n│ scenario \u001b[1mbaseline\u001b[0m                                                                                         │\n└──────────────────────────────────── synthetic data · no real facility ────────────────────────────────────┘\n\u001b[3m                                Stock status (months of stock · ZAPS status)                                 \u001b[0m\n┌────────────────────────────────────────┬──────────┬───────────┬─────────┬────────┬──────────────┬─────────┐\n│\u001b[1m                                        \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m         \u001b[0m│\u001b[1m        \u001b[0m│\u001b[1m \u001b[0m\u001b[1m   River    \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Store\u001b[0m\u001b[1m \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1mMedicine                              \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Market \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMine Road\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mHilltop\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mValley\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Crossing  \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m(packs)\u001b[0m\u001b[1m \u001b[0m│\n├────────────────────────────────────────┼──────────┼───────────┼─────────┼────────┼──────────────┼─────────┤\n│ Artemether-lumefantrine 20/120 mg  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      80 │\n│ Malaria rapid diagnostic test  [E]     │ \u001b[36m8.1 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      16 │\n│ Amoxicillin 250 mg dispersible  [V]    │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      51 │\n│ Paracetamol 500 mg  [N]                │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[32m   4.1 ok   \u001b[0m │      26 │\n│ ORS and zinc co-pack  [V]              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      86 │\n│ Oxytocin 10 IU injection  [V]          │ \u001b[36m7.9 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m5.1 ok\u001b[0m │ \u001b[33m  3.9 low   \u001b[0m │      11 │\n│ Tenofovir/lamivudine/dolutegravir  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │      67 │\n│ RHZE  [V]                              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[32m4.1 ok \u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  3.9 low   \u001b[0m │      17 │\n│ Amlodipine 5 mg  [E]                   │ \u001b[36m9.5 over\u001b[0m │ \u001b[1;31m0.4 EOP\u001b[0m\u001b[1;31m !\u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[33m  4.0 low   \u001b[0m │       0 │\n│ Metformin 500 mg  [E]                  │ \u001b[36m8.0 over\u001b[0m │ \u001b[33m 2.0 low \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m5.0 ok\u001b[0m │ \u001b[32m   4.0 ok   \u001b[0m │       0 │\n└────────────────────────────────────────┴──────────┴───────────┴─────────┴────────┴──────────────┴─────────┘\n\u001b[2mReadings as of the last monthly report; projected forward with AMC. \u001b[0m\u001b[1;2;31m!\u001b[0m\u001b[2m = projected stock-out before the \u001b[0m\n\u001b[2mexpected resupply.\u001b[0m\n\u001b[3m                                 Projected stock-outs (1), most urgent first                                 \u001b[0m\n┌────┬───────────────────┬─────────────────┬─────┬──────────┬───────────┬───────────────────┬───────────────┐\n│\u001b[1m \u001b[0m\u001b[1m# \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mClinic           \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMedicine       \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mVEN\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mRuns out\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDays left\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mExpected resupply\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNeeds (packs)\u001b[0m\u001b[1m \u001b[0m│\n├────┼───────────────────┼─────────────────┼─────┼──────────┼───────────┼───────────────────┼───────────────┤\n│ 1  │ Mine Road Clinic  │ Amlodipine 5 mg │ E   │ 26 Jan   │ 11.8      │ 08 Mar            │ 59            │\n└────┴───────────────────┴─────────────────┴─────┴──────────┴───────────┴───────────────────┴───────────────┘\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "projecting Amlodipine 5 mg at Mine Road Clinic"
+   },
+   "screen": "\u001b[92m─────────── \u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m/\u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m  Mine Road Clinic: Amlodipine \u001b[0m\u001b[1;36m5\u001b[0m\u001b[1m mg\u001b[0m  runs out \u001b[1;36m26\u001b[0m Jan \u001b[1m(\u001b[0m\u001b[1;36m11.8\u001b[0m days\u001b[1m)\u001b[0m · needs \u001b[1;36m59\u001b[0m packs\u001b[92m ────────────\u001b[0m\n  \u001b[2m→ projecting Amlodipine \u001b[0m\u001b[1;2;36m5\u001b[0m\u001b[2m mg at Mine Road Clinic…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "finding donors for Amlodipine 5 mg"
+   },
+   "screen": "  \u001b[2m→ finding donors for Amlodipine \u001b[0m\u001b[1;2;36m5\u001b[0m\u001b[2m mg…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Market Clinic → Mine Road Clinic (59 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Market Clinic → Mine Road Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m59\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking the plan"
+   },
+   "screen": "  \u001b[2m→ checking the plan…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "submitting the proposal"
+   },
+   "screen": "  \u001b[2m→ submitting the proposal…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "proposal ready"
+   },
+   "screen": "  \u001b[2m→ proposal ready…\u001b[0m\n"
+  },
+  {
+   "kind": "proposal",
+   "data": {
+    "proposal": {
+     "type": "transfer_plan",
+     "recipient": "mine_road",
+     "medicine": "amlo",
+     "transfers": [
+      {
+       "donor": "market",
+       "quantity": 59,
+       "tier": "surplus",
+       "uses_short_dated": false,
+       "short_dated_quantity": 0,
+       "transport_option_id": "public_transport:market>mine_road:2027-01-16",
+       "backup_option_id": null
+      }
+     ],
+     "escalation": null,
+     "rationale": "Market Clinic has 90 packs of surplus, so all 59 packs can come from stock above its Max without leaving it short. Staff on public transport on 16 January is the most reliable (90%), soonest and cheapest option that arrives in time; informal transport is ruled out because the route is too long."
+    }
+   },
+   "screen": "\u001b[32m┌─\u001b[0m\u001b[32m─────────────────────────────────────────────\u001b[0m\u001b[32m \u001b[0m\u001b[1;32mTransfer plan\u001b[0m\u001b[32m \u001b[0m\u001b[32m─────────────────────────────────────────────\u001b[0m\u001b[32m─┐\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mTransfer 1\u001b[0m\u001b[1m \u001b[0m\u001b[1m59 packs\u001b[0m from \u001b[1mMarket Clinic\u001b[0m · \u001b[36mSurplus\u001b[0m                                                          \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mStaff on public transport, departs Sat 16 Jan · Mine Road Clinic → Market Clinic → Mine Road   \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0mClinic                                                                                         \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0marrives Sat 16 Jan (lead time 1 d) · stock-out 26 Jan · margin 10.8 d                          \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mreliability \u001b[32m90%\u001b[0m · cost $4.80 · 2.95 kg                                                         \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[35m⚑ a worker is away from Mine Road Clinic on 2027-01-16\u001b[0m                                         \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mCoverage  \u001b[0m\u001b[1m \u001b[0m59 of 59 packs within the district                                                             \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mWhy       \u001b[0m\u001b[1m \u001b[0m\u001b[3mMarket Clinic has 90 packs of surplus, so all 59 packs can come from stock above its Max \u001b[0m      \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mwithout leaving it short. Staff on public transport on 16 January is the most reliable (90%), \u001b[0m \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3msoonest and cheapest option that arrives in time; informal transport is ruled out because the \u001b[0m \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mroute is too long.\u001b[0m                                                                             \u001b[32m│\u001b[0m\n\u001b[32m└───────────────────────────────────────────────────────────────────────────────────────────────────────────┘\u001b[0m\n"
+  },
+  {
+   "kind": "decision",
+   "data": {
+    "action": "approve",
+    "text": "auto-approved (scripted run)"
+   },
+   "screen": "\u001b[1mDistrict Pharmacy Manager\u001b[0m: \u001b[32mapproved\u001b[0m \u001b[1;2m(\u001b[0m\u001b[2m--auto-approve\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  },
+  {
+   "kind": "end",
+   "data": {
+    "decisions": [
+     {
+      "shortage": "Mine Road Clinic: Amlodipine 5 mg",
+      "proposal_type": "transfer_plan",
+      "decision": "approved",
+      "reason": "auto-approved (scripted run)"
+     }
+    ]
+   },
+   "screen": "\u001b[32mApproved.\u001b[0m Drafts: \u001b[1;36m01\u001b[0m-mine_road-amlo-voucher-market.md\n\u001b[3m                                                 Run summary                                                 \u001b[0m\n┌────┬───────────────────────────────────────┬─────────────────┬───────────┬────────────────────────────────┐\n│\u001b[1m \u001b[0m\u001b[1m# \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mShortage                             \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mProposal       \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDecision \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNote                          \u001b[0m\u001b[1m \u001b[0m│\n├────┼───────────────────────────────────────┼─────────────────┼───────────┼────────────────────────────────┤\n│ 1  │ Mine Road Clinic: Amlodipine 5 mg     │ transfer_plan   │ \u001b[32mapproved\u001b[0m  │ auto-approved (scripted run)   │\n└────┴───────────────────────────────────────┴─────────────────┴───────────┴────────────────────────────────┘\nDecision log and draft documents: \n\u001b[1mruns\\\u001b[0m\u001b[1;36m20261203\u001b[0m\u001b[1m-\u001b[0m\u001b[1;36m180034\u001b[0m\u001b[1m-baseline\u001b[0m  \u001b[1;2m(\u001b[0m\u001b[2mnothing was sent\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  }
+ ]
+}

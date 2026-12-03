@@ -1,0 +1,43 @@
+{
+  "shortages": [
+    {
+      "facility": "hilltop",
+      "medicine": "tld",
+      "days_until_stockout": 6.37,
+      "projected_stockout_date": "2027-01-21",
+      "status": "at_emergency_order_point",
+      "quantity_needed": 65
+    }
+  ],
+  "target": {
+    "amc": 32.2826,
+    "estimated_stock_today": 6.8587,
+    "expected_resupply_date": "2027-03-08"
+  },
+  "donors": {
+    "store": {
+      "surplus": 30,
+      "borrowing": 0,
+      "short_dated": 0
+    },
+    "mine_road": {
+      "surplus": 0,
+      "borrowing": 31,
+      "short_dated": 0
+    }
+  },
+  "in_time_options": [
+    {
+      "id": "district_vehicle:store>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 42.0
+    },
+    {
+      "id": "district_vehicle:mine_road>hilltop:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 66.5
+    }
+  ]
+}

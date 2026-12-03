@@ -1,0 +1,40 @@
+# medaccess configuration. Every tunable rule lives here, not in code.
+# Values follow the Zimbabwe ZAPS rules (see the research on branch
+# research/zimbabwe-supply-chain) unless marked as a demo choice.
+
+[stock_rules]
+# Months of AMC (average monthly consumption).
+min_months = 4
+max_months = 7
+emergency_order_point_months = 1
+# AMC look-back windows, in months.
+amc_window_months = 3
+seasonal_amc_window_months = 6
+
+[planning]
+# Added to the scheduled NatPharm delivery to get the expected resupply date.
+delivery_delay_allowance_days = 14
+# A transfer covers the recipient until the expected resupply plus this buffer.
+coverage_buffer_days = 14
+# A transfer arrives in time only if lead time + margin < days until stock-out.
+safety_margin_days = 2
+# Below this reliability the agent must also name a backup option.
+backup_reliability_threshold = 0.70
+# Informal transport (bicycle, motorbike, scotch cart) only for trips of at most this many km.
+informal_max_km = 15
+# "Short-dated" means expiring within this many days (ZAPS: 3 months).
+short_dated_window_days = 90
+
+[season]
+# November to March.
+rainy_months = [11, 12, 1, 2, 3]
+gravel_rainy_multiplier = 1.5
+
+[agent]
+model = "claude-opus-5-5"
+effort = "high"
+max_tokens = 16000
+
+[data]
+baseline_dir = "data/baseline"
+scenarios_dir = "scenarios"

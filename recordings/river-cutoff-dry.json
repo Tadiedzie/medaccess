@@ -1,0 +1,120 @@
+{
+ "format": 1,
+ "tool": "medaccess",
+ "scenario": "river-cutoff-dry",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "recorded_at": "2026-12-03T18:02:38",
+ "events": [
+  {
+   "kind": "start",
+   "data": {
+    "scenario": "river-cutoff-dry",
+    "shortages": 1
+   },
+   "screen": "┌───────────────────────────────────────────────────────────────────────────────────────────────────────────┐\n│ \u001b[1mDemo District\u001b[0m  ·  15 January 2027  ·  dry season  ·  scenario \u001b[1mriver-cutoff-dry\u001b[0m                            │\n└──────────────────────────────────── synthetic data · no real facility ────────────────────────────────────┘\n\u001b[3m                                Stock status (months of stock · ZAPS status)                                 \u001b[0m\n┌────────────────────────────────────────┬──────────┬───────────┬─────────┬──────────┬────────────┬─────────┐\n│\u001b[1m                                        \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m         \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  River   \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Store\u001b[0m\u001b[1m \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1mMedicine                              \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Market \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMine Road\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mHilltop\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Valley \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Crossing \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m(packs)\u001b[0m\u001b[1m \u001b[0m│\n├────────────────────────────────────────┼──────────┼───────────┼─────────┼──────────┼────────────┼─────────┤\n│ Artemether-lumefantrine 20/120 mg  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 4.0 low  \u001b[0m │      80 │\n│ Malaria rapid diagnostic test  [E]     │ \u001b[36m8.1 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 4.0 low  \u001b[0m │      16 │\n│ Amoxicillin 250 mg dispersible  [V]    │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 4.0 low  \u001b[0m │      51 │\n│ Paracetamol 500 mg  [N]                │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[32m  4.1 ok  \u001b[0m │      26 │\n│ ORS and zinc co-pack  [V]              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[36m9.2 over\u001b[0m │ \u001b[1;31m0.3 EOP\u001b[0m\u001b[1;31m !\u001b[0m\u001b[1;31m \u001b[0m │      86 │\n│ Oxytocin 10 IU injection  [V]          │ \u001b[36m7.9 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m3.9 low\u001b[0m │ \u001b[32m 5.1 ok \u001b[0m │ \u001b[33m 3.9 low  \u001b[0m │      11 │\n│ Tenofovir/lamivudine/dolutegravir  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 4.0 low  \u001b[0m │      67 │\n│ RHZE  [V]                              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[32m4.1 ok \u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 3.9 low  \u001b[0m │      17 │\n│ Amlodipine 5 mg  [E]                   │ \u001b[36m9.5 over\u001b[0m │ \u001b[32m 4.4 ok  \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[33m 4.0 low  \u001b[0m │       0 │\n│ Metformin 500 mg  [E]                  │ \u001b[36m8.0 over\u001b[0m │ \u001b[33m 2.0 low \u001b[0m │ \u001b[33m4.0 low\u001b[0m │ \u001b[32m 5.0 ok \u001b[0m │ \u001b[32m  4.0 ok  \u001b[0m │       0 │\n└────────────────────────────────────────┴──────────┴───────────┴─────────┴──────────┴────────────┴─────────┘\n\u001b[2mReadings as of the last monthly report; projected forward with AMC. \u001b[0m\u001b[1;2;31m!\u001b[0m\u001b[2m = projected stock-out before the \u001b[0m\n\u001b[2mexpected resupply.\u001b[0m\n\u001b[3m                                 Projected stock-outs (1), most urgent first                                 \u001b[0m\n┌───┬───────────────────┬───────────────────┬─────┬──────────┬───────────┬──────────────────┬───────────────┐\n│\u001b[1m   \u001b[0m│\u001b[1m                   \u001b[0m│\u001b[1m                   \u001b[0m│\u001b[1m     \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m \u001b[0m\u001b[1mExpected        \u001b[0m\u001b[1m \u001b[0m│\u001b[1m               \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mClinic           \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMedicine         \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mVEN\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mRuns out\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDays left\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mresupply        \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNeeds (packs)\u001b[0m\u001b[1m \u001b[0m│\n├───┼───────────────────┼───────────────────┼─────┼──────────┼───────────┼──────────────────┼───────────────┤\n│ 1 │ River Crossing    │ ORS and zinc      │ V   │ 24 Jan   │ 9.5       │ 08 Mar           │ 28            │\n│   │ Clinic            │ co-pack           │     │          │           │                  │               │\n└───┴───────────────────┴───────────────────┴─────┴──────────┴───────────┴──────────────────┴───────────────┘\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "projecting ORS and zinc co-pack at River Crossing Clinic"
+   },
+   "screen": "\u001b[92m─────── \u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m/\u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m  River Crossing Clinic: ORS and zinc co-pack\u001b[0m  runs out \u001b[1;36m24\u001b[0m Jan \u001b[1m(\u001b[0m\u001b[1;36m9.5\u001b[0m days\u001b[1m)\u001b[0m · needs \u001b[1;36m28\u001b[0m packs\u001b[92m ───────\u001b[0m\n  \u001b[2m→ projecting ORS and zinc co-pack at River Crossing Clinic…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "finding donors for ORS and zinc co-pack"
+   },
+   "screen": "  \u001b[2m→ finding donors for ORS and zinc co-pack…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport District store (District Hospital) → River Crossing Clinic (28 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport District store \u001b[0m\u001b[1;2m(\u001b[0m\u001b[2mDistrict Hospital\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m28\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Valley Clinic → River Crossing Clinic (28 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Valley Clinic → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m28\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Market Clinic → River Crossing Clinic (28 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Market Clinic → River Crossing Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m28\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking the plan"
+   },
+   "screen": "  \u001b[2m→ checking the plan…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "submitting the proposal"
+   },
+   "screen": "  \u001b[2m→ submitting the proposal…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "proposal ready"
+   },
+   "screen": "  \u001b[2m→ proposal ready…\u001b[0m\n"
+  },
+  {
+   "kind": "proposal",
+   "data": {
+    "proposal": {
+     "type": "transfer_plan",
+     "recipient": "river_crossing",
+     "medicine": "ors",
+     "transfers": [
+      {
+       "donor": "store",
+       "quantity": 28,
+       "tier": "surplus",
+       "uses_short_dated": false,
+       "short_dated_quantity": 0,
+       "transport_option_id": "district_vehicle:store>river_crossing:2027-01-19",
+       "backup_option_id": "district_vehicle:store>river_crossing:2027-01-17"
+      }
+     ],
+     "escalation": null,
+     "rationale": "The District store has 86 packs of Surplus and its planned district vehicle trip on 19 January arrives before the 24 January stock-out, at the same 60% reliability as other in-time options but cheaper and standard rather than informal. Because reliability is below 70%, the unplanned district vehicle trip on 17 January (needs fuel and DMO approval) is named as backup."
+    }
+   },
+   "screen": "\u001b[32m┌─\u001b[0m\u001b[32m─────────────────────────────────────────────\u001b[0m\u001b[32m \u001b[0m\u001b[1;32mTransfer plan\u001b[0m\u001b[32m \u001b[0m\u001b[32m─────────────────────────────────────────────\u001b[0m\u001b[32m─┐\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mTransfer 1\u001b[0m\u001b[1m \u001b[0m\u001b[1m28 packs\u001b[0m from \u001b[1mDistrict store (District Hospital)\u001b[0m · \u001b[36mSurplus\u001b[0m                                     \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mDistrict vehicle, departs Tue 19 Jan · District store (District Hospital) → River Crossing     \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0mClinic                                                                                         \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0marrives Tue 19 Jan (lead time 4 d) · stock-out 24 Jan · margin 5.5 d                           \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mreliability \u001b[33m60%\u001b[0m · cost $19.60 · 1.4 kg                                                         \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[35m⚑ planned trip 2027-01-19\u001b[0m                                                                      \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mbackup: District vehicle, departs 17 Jan, arrives 17 Jan (50%)                                 \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mCoverage  \u001b[0m\u001b[1m \u001b[0m28 of 28 packs within the district                                                             \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1mWhy       \u001b[0m\u001b[1m \u001b[0m\u001b[3mThe District store has 86 packs of Surplus and its planned district vehicle trip on 19 January\u001b[0m \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3marrives before the 24 January stock-out, at the same 60% reliability as other in-time options \u001b[0m \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mbut cheaper and standard rather than informal. Because reliability is below 70%, the unplanned\u001b[0m \u001b[32m│\u001b[0m\n\u001b[32m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mdistrict vehicle trip on 17 January (needs fuel and DMO approval) is named as backup.\u001b[0m          \u001b[32m│\u001b[0m\n\u001b[32m└───────────────────────────────────────────────────────────────────────────────────────────────────────────┘\u001b[0m\n"
+  },
+  {
+   "kind": "decision",
+   "data": {
+    "action": "approve",
+    "text": "auto-approved (scripted run)"
+   },
+   "screen": "\u001b[1mDistrict Pharmacy Manager\u001b[0m: \u001b[32mapproved\u001b[0m \u001b[1;2m(\u001b[0m\u001b[2m--auto-approve\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  },
+  {
+   "kind": "end",
+   "data": {
+    "decisions": [
+     {
+      "shortage": "River Crossing Clinic: ORS and zinc co-pack",
+      "proposal_type": "transfer_plan",
+      "decision": "approved",
+      "reason": "auto-approved (scripted run)"
+     }
+    ]
+   },
+   "screen": "\u001b[32mApproved.\u001b[0m Drafts: \u001b[1;36m01\u001b[0m-river_crossing-ors-voucher-store.md\n\u001b[3m                                                 Run summary                                                 \u001b[0m\n┌───┬─────────────────────────────────────────────┬───────────────┬──────────┬──────────────────────────────┐\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mShortage                                   \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mProposal     \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDecision\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNote                        \u001b[0m\u001b[1m \u001b[0m│\n├───┼─────────────────────────────────────────────┼───────────────┼──────────┼──────────────────────────────┤\n│ 1 │ River Crossing Clinic: ORS and zinc co-pack │ transfer_plan │ \u001b[32mapproved\u001b[0m │ auto-approved (scripted run) │\n└───┴─────────────────────────────────────────────┴───────────────┴──────────┴──────────────────────────────┘\nDecision log and draft documents: \n\u001b[1mruns\\\u001b[0m\u001b[1;36m20261203\u001b[0m\u001b[1m-\u001b[0m\u001b[1;36m180210\u001b[0m\u001b[1m-river-cutoff-dry\u001b[0m  \u001b[1;2m(\u001b[0m\u001b[2mnothing was sent\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  }
+ ]
+}

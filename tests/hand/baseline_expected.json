@@ -1,0 +1,189 @@
+{
+  "mine_road_amlo": {
+    "amc": 32.4419,
+    "daily_rate": 1.0814,
+    "days_since_reading": 15,
+    "estimated_stock_today": 12.7791,
+    "days_until_stockout": 11.8172,
+    "projected_stockout_date": "2027-01-26",
+    "expected_resupply_date": "2027-03-08",
+    "is_projected_stockout": true,
+    "months_of_stock": 0.3939,
+    "status": "at_emergency_order_point",
+    "quantity_needed": 59
+  },
+  "projected_stockouts": [
+    {
+      "facility": "mine_road",
+      "medicine": "amlo",
+      "days_until_stockout": 11.82,
+      "projected_stockout_date": "2027-01-26",
+      "status": "at_emergency_order_point"
+    }
+  ],
+  "amlo_donors_for_mine_road": {
+    "store": {
+      "estimated_stock_today": 0.0,
+      "max_level": null,
+      "min_level": null,
+      "surplus": 0,
+      "keep_level": null,
+      "borrowing": 0
+    },
+    "market": {
+      "estimated_stock_today": 343.9022,
+      "max_level": 253.3696,
+      "min_level": 144.7826,
+      "surplus": 90,
+      "keep_level": 144.7826,
+      "borrowing": 109
+    },
+    "hilltop": {
+      "estimated_stock_today": 64.8478,
+      "max_level": 114.1304,
+      "min_level": 65.2174,
+      "surplus": 0,
+      "keep_level": 65.2174,
+      "borrowing": 0
+    },
+    "valley": {
+      "estimated_stock_today": 99.0543,
+      "max_level": 139.2391,
+      "min_level": 79.5652,
+      "surplus": 0,
+      "keep_level": 79.5652,
+      "borrowing": 19
+    },
+    "river_crossing": {
+      "estimated_stock_today": 47.9674,
+      "max_level": 84.4565,
+      "min_level": 48.2609,
+      "surplus": 0,
+      "keep_level": 48.2609,
+      "borrowing": 0
+    }
+  },
+  "options_market_to_mine_road_amlo_40": [
+    {
+      "mode": "public_transport",
+      "departure": "2027-01-16",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "mine_road",
+        "market",
+        "mine_road"
+      ],
+      "km": 80.0,
+      "loop_km": 80.0,
+      "hours": 6.4286,
+      "arrival": "2027-01-16",
+      "lead_time_days": 1,
+      "cost_usd": 4.8,
+      "reliability": 0.9,
+      "in_time": true
+    },
+    {
+      "mode": "informal",
+      "departure": "2027-01-16",
+      "possible": false,
+      "reason": "route is 40 km, over the informal limit of 15 km",
+      "reasons": [
+        "route is 40 km, over the informal limit of 15 km"
+      ],
+      "route": null,
+      "km": null,
+      "loop_km": null,
+      "hours": null,
+      "arrival": null,
+      "lead_time_days": null,
+      "cost_usd": null,
+      "reliability": 0.6,
+      "in_time": null
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-01-19",
+      "departure": "2027-01-19",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "store",
+        "market",
+        "mine_road",
+        "store"
+      ],
+      "km": 52.0,
+      "loop_km": 87.0,
+      "hours": 2.8,
+      "arrival": "2027-01-19",
+      "lead_time_days": 4,
+      "cost_usd": 30.45,
+      "reliability": 0.6,
+      "in_time": true
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-02",
+      "departure": "2027-02-02",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "store",
+        "market",
+        "mine_road",
+        "store"
+      ],
+      "km": 52.0,
+      "loop_km": 87.0,
+      "hours": 2.8,
+      "arrival": "2027-02-02",
+      "lead_time_days": 18,
+      "cost_usd": 30.45,
+      "reliability": 0.6,
+      "in_time": false
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "trip-2027-02-16",
+      "departure": "2027-02-16",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "store",
+        "market",
+        "mine_road",
+        "store"
+      ],
+      "km": 52.0,
+      "loop_km": 87.0,
+      "hours": 2.8,
+      "arrival": "2027-02-16",
+      "lead_time_days": 32,
+      "cost_usd": 30.45,
+      "reliability": 0.6,
+      "in_time": false
+    },
+    {
+      "mode": "district_vehicle",
+      "trip": "unplanned",
+      "departure": "2027-01-17",
+      "possible": true,
+      "reason": null,
+      "route": [
+        "store",
+        "market",
+        "mine_road",
+        "store"
+      ],
+      "km": 52.0,
+      "loop_km": 87.0,
+      "hours": 2.8,
+      "arrival": "2027-01-17",
+      "lead_time_days": 2,
+      "cost_usd": 30.45,
+      "reliability": 0.5,
+      "in_time": true
+    }
+  ]
+}

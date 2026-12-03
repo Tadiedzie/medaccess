@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "tool": "medaccess",
+ "scenario": "vehicle-cancelled",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "recorded_at": "2026-12-03T18:03:45",
+ "events": [
+  {
+   "kind": "start",
+   "data": {
+    "scenario": "vehicle-cancelled",
+    "shortages": 1
+   },
+   "screen": "┌───────────────────────────────────────────────────────────────────────────────────────────────────────────┐\n│ \u001b[1mDemo District\u001b[0m  ·  15 January 2027  ·  rainy season: River Crossing Clinic cut off for vehicles  ·         │\n│ scenario \u001b[1mvehicle-cancelled\u001b[0m                                                                                │\n└──────────────────────────────────── synthetic data · no real facility ────────────────────────────────────┘\n\u001b[3m                                Stock status (months of stock · ZAPS status)                                 \u001b[0m\n┌────────────────────────────────────────┬──────────┬───────────┬───────────┬─────────┬───────────┬─────────┐\n│\u001b[1m                                        \u001b[0m│\u001b[1m          \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m           \u001b[0m│\u001b[1m         \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  River  \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m  Store\u001b[0m\u001b[1m \u001b[0m│\n│\u001b[1m \u001b[0m\u001b[1mMedicine                              \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Market \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMine Road\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m Hilltop \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mValley \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mCrossing \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1m(packs)\u001b[0m\u001b[1m \u001b[0m│\n├────────────────────────────────────────┼──────────┼───────────┼───────────┼─────────┼───────────┼─────────┤\n│ Artemether-lumefantrine 20/120 mg  [V] │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │      80 │\n│ Malaria rapid diagnostic test  [E]     │ \u001b[36m8.1 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 3.9 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │      16 │\n│ Amoxicillin 250 mg dispersible  [V]    │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │      51 │\n│ Paracetamol 500 mg  [N]                │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 3.9 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[32m 4.1 ok  \u001b[0m │      26 │\n│ ORS and zinc co-pack  [V]              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │      86 │\n│ Oxytocin 10 IU injection  [V]          │ \u001b[36m7.9 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[33m 3.9 low \u001b[0m │ \u001b[32m5.1 ok \u001b[0m │ \u001b[33m 3.9 low \u001b[0m │      11 │\n│ Tenofovir/lamivudine/dolutegravir  [V] │ \u001b[33m3.8 low \u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[1;31m0.2 EOP\u001b[0m\u001b[1;31m !\u001b[0m │ \u001b[33m3.2 low\u001b[0m │ \u001b[33m 4.0 low \u001b[0m │      30 │\n│ RHZE  [V]                              │ \u001b[36m8.0 over\u001b[0m │ \u001b[32m 4.5 ok  \u001b[0m │ \u001b[32m 4.1 ok  \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 3.9 low \u001b[0m │      17 │\n│ Amlodipine 5 mg  [E]                   │ \u001b[36m9.5 over\u001b[0m │ \u001b[32m 4.4 ok  \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │       0 │\n│ Metformin 500 mg  [E]                  │ \u001b[36m8.0 over\u001b[0m │ \u001b[33m 2.0 low \u001b[0m │ \u001b[33m 4.0 low \u001b[0m │ \u001b[32m5.0 ok \u001b[0m │ \u001b[32m 4.0 ok  \u001b[0m │       0 │\n└────────────────────────────────────────┴──────────┴───────────┴───────────┴─────────┴───────────┴─────────┘\n\u001b[2mReadings as of the last monthly report; projected forward with AMC. \u001b[0m\u001b[1;2;31m!\u001b[0m\u001b[2m = projected stock-out before the \u001b[0m\n\u001b[2mexpected resupply.\u001b[0m\n\u001b[3m                                 Projected stock-outs (1), most urgent first                                 \u001b[0m\n┌───┬────────────────┬─────────────────────┬─────┬──────────┬───────────┬───────────────────┬───────────────┐\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mClinic        \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mMedicine           \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mVEN\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mRuns out\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDays left\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mExpected resupply\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNeeds (packs)\u001b[0m\u001b[1m \u001b[0m│\n├───┼────────────────┼─────────────────────┼─────┼──────────┼───────────┼───────────────────┼───────────────┤\n│ 1 │ Hilltop Clinic │ Tenofovir/lamivudi… │ V   │ 21 Jan   │ 6.4       │ 08 Mar            │ 65            │\n│   │                │ (TLD)               │     │          │           │                   │               │\n└───┴────────────────┴─────────────────────┴─────┴──────────┴───────────┴───────────────────┴───────────────┘\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "projecting Tenofovir/lamivudine/dolutegravir (TLD) at Hilltop Clinic"
+   },
+   "screen": "\u001b[92m─ \u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m/\u001b[0m\u001b[1;36m1\u001b[0m\u001b[1m  Hilltop Clinic: Tenofovir/lamivudine/dolutegravir \u001b[0m\u001b[1m(\u001b[0m\u001b[1mTLD\u001b[0m\u001b[1m)\u001b[0m  runs out \u001b[1;36m21\u001b[0m Jan \u001b[1m(\u001b[0m\u001b[1;36m6.4\u001b[0m days\u001b[1m)\u001b[0m · needs \u001b[1;36m65\u001b[0m packs\u001b[92m ─\u001b[0m\n  \u001b[2m→ projecting Tenofovir/lamivudine/dolutegravir \u001b[0m\u001b[1;2m(\u001b[0m\u001b[2mTLD\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m at Hilltop Clinic…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "finding donors for Tenofovir/lamivudine/dolutegravir (TLD)"
+   },
+   "screen": "  \u001b[2m→ finding donors for Tenofovir/lamivudine/dolutegravir \u001b[0m\u001b[1;2m(\u001b[0m\u001b[2mTLD\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport District store (District Hospital) → Hilltop Clinic (30 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport District store \u001b[0m\u001b[1;2m(\u001b[0m\u001b[2mDistrict Hospital\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m → Hilltop Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m30\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking transport Mine Road Clinic → Hilltop Clinic (31 packs)"
+   },
+   "screen": "  \u001b[2m→ checking transport Mine Road Clinic → Hilltop Clinic \u001b[0m\u001b[1;2m(\u001b[0m\u001b[1;2;36m31\u001b[0m\u001b[2m packs\u001b[0m\u001b[1;2m)\u001b[0m\u001b[2m…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking the plan"
+   },
+   "screen": "  \u001b[2m→ checking the plan…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "checking the plan"
+   },
+   "screen": "  \u001b[2m→ checking the plan…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "submitting the proposal"
+   },
+   "screen": "  \u001b[2m→ submitting the proposal…\u001b[0m\n"
+  },
+  {
+   "kind": "step",
+   "data": {
+    "line": "proposal ready"
+   },
+   "screen": "  \u001b[2m→ proposal ready…\u001b[0m\n"
+  },
+  {
+   "kind": "proposal",
+   "data": {
+    "proposal": {
+     "type": "partial_plus_escalation",
+     "recipient": "hilltop",
+     "medicine": "tld",
+     "transfers": [
+      {
+       "donor": "store",
+       "quantity": 30,
+       "tier": "surplus",
+       "uses_short_dated": false,
+       "short_dated_quantity": 0,
+       "transport_option_id": "district_vehicle:store>hilltop:2027-01-17",
+       "backup_option_id": null
+      },
+      {
+       "donor": "mine_road",
+       "quantity": 31,
+       "tier": "borrowing",
+       "uses_short_dated": false,
+       "short_dated_quantity": 0,
+       "transport_option_id": "district_vehicle:mine_road>hilltop:2027-01-17",
+       "backup_option_id": null
+      }
+     ],
+     "escalation": {
+      "quantity_requested": 4,
+      "options_ruled_out": [
+       {
+        "option": "District store (further stock)",
+        "reason": "Only 30 packs of surplus; no borrowing capacity (0)"
+       },
+       {
+        "option": "Mine Road Clinic (further stock)",
+        "reason": "No surplus (0); borrowing capped at 31 packs, down to its Min"
+       },
+       {
+        "option": "public_transport:store>hilltop:2027-01-16 / public_transport:mine_road>hilltop:2027-01-16",
+        "reason": "No kombi route to Hilltop Clinic"
+       },
+       {
+        "option": "informal:store>hilltop:2027-01-16 / informal:mine_road>hilltop:2027-01-16",
+        "reason": "Routes are 60 km and 95 km, over the 15 km limit for informal transport"
+       },
+       {
+        "option": "district_vehicle planned trips 2027-02-02 and 2027-02-16",
+        "reason": "Arrive after the 21 January stock-out (not in time)"
+       }
+      ]
+     },
+     "rationale": "The district store's 30 surplus packs plus 31 borrowed from Mine Road are all that donors can give, and the unplanned district vehicle trip on 17 January is the only option that arrives before the 21 January stock-out. The remaining 4 packs are escalated because no other donor has TLD to spare."
+    }
+   },
+   "screen": "\u001b[33m┌─\u001b[0m\u001b[33m─────────────────────────────────────\u001b[0m\u001b[33m \u001b[0m\u001b[1;33mPartial transfer + Escalation\u001b[0m\u001b[33m \u001b[0m\u001b[33m─────────────────────────────────────\u001b[0m\u001b[33m─┐\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mTransfer 1\u001b[0m\u001b[1m \u001b[0m\u001b[1m30 packs\u001b[0m from \u001b[1mDistrict store (District Hospital)\u001b[0m · \u001b[36mSurplus\u001b[0m                                     \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mDistrict vehicle, departs Sun 17 Jan · District store (District Hospital) → Hilltop Clinic     \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0marrives Sun 17 Jan (lead time 2 d) · stock-out 21 Jan · margin 4.4 d                           \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mreliability \u001b[33m50%\u001b[0m · cost $42.00 · 1.8 kg                                                         \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[35m⚑ unplanned trip: needs fuel and the District Medical Officer's approval\u001b[0m                       \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mTransfer 2\u001b[0m\u001b[1m \u001b[0m\u001b[1m31 packs\u001b[0m from \u001b[1mMine Road Clinic\u001b[0m · \u001b[33mBorrowing\u001b[0m (donor goes down towards its Min)                   \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mDistrict vehicle, departs Sun 17 Jan · District store (District Hospital) → Mine Road Clinic → \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0mDistrict store (District Hospital) → Hilltop Clinic                                            \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0marrives Sun 17 Jan (lead time 2 d) · stock-out 21 Jan · margin 4.4 d                           \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0mreliability \u001b[33m50%\u001b[0m · cost $66.50 · 1.86 kg                                                        \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[35m⚑ unplanned trip: needs fuel and the District Medical Officer's approval\u001b[0m                       \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mEscalation\u001b[0m\u001b[1m \u001b[0m\u001b[1m4 packs\u001b[0m requested: NatPharm emergency order + notice to the Provincial Pharmacist              \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ District store (further stock): Only 30 packs of surplus; no borrowing capacity (0)\u001b[0m          \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ Mine Road Clinic (further stock): No surplus (0); borrowing capped at 31 packs, down to its \u001b[0m \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mMin\u001b[0m                                                                                            \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ public_transport:store>hilltop:2027-01-16 / public_transport:mine_road>hilltop:2027-01-16: \u001b[0m  \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mNo kombi route to Hilltop Clinic\u001b[0m                                                               \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ informal:store>hilltop:2027-01-16 / informal:mine_road>hilltop:2027-01-16: Routes are 60 km \u001b[0m \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mand 95 km, over the 15 km limit for informal transport\u001b[0m                                         \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m          \u001b[0m\u001b[1m \u001b[0m\u001b[2m✗ district_vehicle planned trips 2027-02-02 and 2027-02-16: Arrive after the 21 January \u001b[0m       \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[2mstock-out (not in time)\u001b[0m                                                                        \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mCoverage  \u001b[0m\u001b[1m \u001b[0m61 of 65 packs within the district · shortfall 4                                               \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mWarning   \u001b[0m\u001b[1m \u001b[0m\u001b[33moption district_vehicle:store>hilltop:2027-01-17 is 50% reliable and no backup option exists\u001b[0m   \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mWarning   \u001b[0m\u001b[1m \u001b[0m\u001b[33moption district_vehicle:mine_road>hilltop:2027-01-17 is 50% reliable and no backup option \u001b[0m     \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[33mexists\u001b[0m                                                                                         \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1mWhy       \u001b[0m\u001b[1m \u001b[0m\u001b[3mThe district store's 30 surplus packs plus 31 borrowed from Mine Road are all that donors can \u001b[0m \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mgive, and the unplanned district vehicle trip on 17 January is the only option that arrives \u001b[0m   \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mbefore the 21 January stock-out. The remaining 4 packs are escalated because no other donor \u001b[0m   \u001b[33m│\u001b[0m\n\u001b[33m│\u001b[0m \u001b[1m           \u001b[0m\u001b[3mhas TLD to spare.\u001b[0m                                                                              \u001b[33m│\u001b[0m\n\u001b[33m└───────────────────────────────────────────────────────────────────────────────────────────────────────────┘\u001b[0m\n"
+  },
+  {
+   "kind": "decision",
+   "data": {
+    "action": "approve",
+    "text": "auto-approved (scripted run)"
+   },
+   "screen": "\u001b[1mDistrict Pharmacy Manager\u001b[0m: \u001b[32mapproved\u001b[0m \u001b[1;2m(\u001b[0m\u001b[2m--auto-approve\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  },
+  {
+   "kind": "end",
+   "data": {
+    "decisions": [
+     {
+      "shortage": "Hilltop Clinic: Tenofovir/lamivudine/dolutegravir (TLD)",
+      "proposal_type": "partial_plus_escalation",
+      "decision": "approved",
+      "reason": "auto-approved (scripted run)"
+     }
+    ]
+   },
+   "screen": "\u001b[32mApproved.\u001b[0m Drafts: \u001b[1;36m01\u001b[0m-hilltop-tld-voucher-store.md, \u001b[1;36m01\u001b[0m-hilltop-tld-voucher-mine_road.md, \n\u001b[1;36m01\u001b[0m-hilltop-tld-natpharm-emergency-order.md, \u001b[1;36m01\u001b[0m-hilltop-tld-provincial-notice.md\n\u001b[3m                                                 Run summary                                                 \u001b[0m\n┌───┬───────────────────────────────────┬─────────────────────────┬──────────┬──────────────────────────────┐\n│\u001b[1m \u001b[0m\u001b[1m#\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mShortage                         \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mProposal               \u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mDecision\u001b[0m\u001b[1m \u001b[0m│\u001b[1m \u001b[0m\u001b[1mNote                        \u001b[0m\u001b[1m \u001b[0m│\n├───┼───────────────────────────────────┼─────────────────────────┼──────────┼──────────────────────────────┤\n│ 1 │ Hilltop Clinic:                   │ partial_plus_escalation │ \u001b[32mapproved\u001b[0m │ auto-approved (scripted run) │\n│   │ Tenofovir/lamivudine/dolutegravir │                         │          │                              │\n│   │ (TLD)                             │                         │          │                              │\n└───┴───────────────────────────────────┴─────────────────────────┴──────────┴──────────────────────────────┘\nDecision log and draft documents: \n\u001b[1mruns\\\u001b[0m\u001b[1;36m20261203\u001b[0m\u001b[1m-\u001b[0m\u001b[1;36m180313\u001b[0m\u001b[1m-vehicle-cancelled\u001b[0m  \u001b[1;2m(\u001b[0m\u001b[2mnothing was sent\u001b[0m\u001b[1;2m)\u001b[0m\n"
+  }
+ ]
+}

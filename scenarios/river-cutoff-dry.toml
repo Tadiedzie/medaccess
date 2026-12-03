@@ -1,0 +1,23 @@
+name = "river-cutoff-dry"
+description = "The same shortage as river-cutoff, but in the dry season: the track is open, so the district vehicle can go."
+target = { facility = "river_crossing", medicine = "ors" }
+expected = "transfer_plan"
+expected_modes = ["district_vehicle"]
+season = "dry"
+
+[[stock]]
+facility = "river_crossing"
+medicine = "ors"
+quantity = 12
+
+# Valley Clinic, 8 km away by footpath, is overstocked on ORS.
+[[stock]]
+facility = "valley"
+medicine = "ors"
+quantity = 230
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

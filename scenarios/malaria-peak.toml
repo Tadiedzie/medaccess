@@ -1,0 +1,16 @@
+name = "malaria-peak"
+description = "Rainy-season malaria peak: Hilltop is low on AL. Hilltop has no kombi service, so stock goes by district vehicle."
+target = { facility = "hilltop", medicine = "al" }
+expected = "transfer_plan"
+expected_modes = ["district_vehicle"]
+
+[[stock]]
+facility = "hilltop"
+medicine = "al"
+quantity = 29
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

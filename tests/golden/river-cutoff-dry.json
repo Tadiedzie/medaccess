@@ -1,0 +1,95 @@
+{
+  "shortages": [
+    {
+      "facility": "river_crossing",
+      "medicine": "ors",
+      "days_until_stockout": 9.53,
+      "projected_stockout_date": "2027-01-24",
+      "status": "at_emergency_order_point",
+      "quantity_needed": 28
+    }
+  ],
+  "target": {
+    "amc": 14.6739,
+    "estimated_stock_today": 4.663,
+    "expected_resupply_date": "2027-03-08"
+  },
+  "donors": {
+    "store": {
+      "surplus": 86,
+      "borrowing": 0,
+      "short_dated": 0
+    },
+    "valley": {
+      "surplus": 51,
+      "borrowing": 71,
+      "short_dated": 0
+    },
+    "market": {
+      "surplus": 43,
+      "borrowing": 132,
+      "short_dated": 0
+    },
+    "mine_road": {
+      "surplus": 0,
+      "borrowing": 19,
+      "short_dated": 0
+    }
+  },
+  "in_time_options": [
+    {
+      "id": "district_vehicle:store>river_crossing:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 19.6
+    },
+    {
+      "id": "district_vehicle:store>river_crossing:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 19.6
+    },
+    {
+      "id": "informal:valley>river_crossing:2027-01-16",
+      "lead_time_days": 1,
+      "reliability": 0.6,
+      "cost_usd": 5.0
+    },
+    {
+      "id": "district_vehicle:valley>river_crossing:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 35.0
+    },
+    {
+      "id": "district_vehicle:valley>river_crossing:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 35.0
+    },
+    {
+      "id": "district_vehicle:market>river_crossing:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 28.0
+    },
+    {
+      "id": "district_vehicle:market>river_crossing:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 28.0
+    },
+    {
+      "id": "district_vehicle:mine_road>river_crossing:2027-01-19",
+      "lead_time_days": 4,
+      "reliability": 0.6,
+      "cost_usd": 44.1
+    },
+    {
+      "id": "district_vehicle:mine_road>river_crossing:2027-01-17",
+      "lead_time_days": 2,
+      "reliability": 0.5,
+      "cost_usd": 44.1
+    }
+  ]
+}

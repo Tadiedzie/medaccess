@@ -1,0 +1,24 @@
+name = "short-dated"
+description = "Market Clinic holds amoxicillin expiring at the end of March that it can't use in time; Hilltop needs amoxicillin. Move the short-dated stock first."
+target = { facility = "hilltop", medicine = "amox" }
+expected = "transfer_plan"
+expected_modes = ["district_vehicle"]
+expected_short_dated = true
+
+[[stock]]
+facility = "hilltop"
+medicine = "amox"
+quantity = 9
+
+[[stock]]
+facility = "market"
+medicine = "amox"
+quantity = 236
+short_dated_quantity = 120
+short_dated_expiry = 2027-03-31
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

@@ -1,0 +1,22 @@
+name = "river-cutoff"
+description = "The rains close River Crossing's track to vehicles; it runs short of ORS and zinc. Only a footpath from Valley Clinic gets through."
+target = { facility = "river_crossing", medicine = "ors" }
+expected = "transfer_plan"
+expected_modes = ["informal"]
+
+[[stock]]
+facility = "river_crossing"
+medicine = "ors"
+quantity = 12
+
+# Valley Clinic, 8 km away by footpath, is overstocked on ORS.
+[[stock]]
+facility = "valley"
+medicine = "ors"
+quantity = 230
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

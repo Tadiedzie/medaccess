@@ -1,0 +1,4 @@
+id,date,reliability,cancelled
+trip-2027-01-19,2027-01-19,0.6,false
+trip-2027-02-02,2027-02-02,0.6,false
+trip-2027-02-16,2027-02-16,0.6,false

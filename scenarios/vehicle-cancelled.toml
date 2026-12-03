@@ -1,0 +1,32 @@
+name = "vehicle-cancelled"
+description = "Hilltop is short of TLD, the next planned vehicle trip is cancelled and TLD is tight across the district: an unreliable unplanned trip covers part, the rest is escalated."
+target = { facility = "hilltop", medicine = "tld" }
+expected = "partial_plus_escalation"
+expected_modes = ["district_vehicle"]
+cancelled_trips = ["trip-2027-01-19"]
+
+[[stock]]
+facility = "hilltop"
+medicine = "tld"
+quantity = 23
+
+[[stock]]
+facility = "market"
+medicine = "tld"
+quantity = 280
+
+[[stock]]
+facility = "valley"
+medicine = "tld"
+quantity = 150
+
+[[stock]]
+facility = "store"
+medicine = "tld"
+quantity = 30
+
+# Mine Road amlodipine is the baseline story; settle it so this scenario stays focused.
+[[stock]]
+facility = "mine_road"
+medicine = "amlo"
+quantity = 160

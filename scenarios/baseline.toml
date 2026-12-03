@@ -1,0 +1,5 @@
+name = "baseline"
+description = "The everyday case: Mine Road runs short of amlodipine; Market Clinic has Surplus on the kombi route."
+target = { facility = "mine_road", medicine = "amlo" }
+expected = "transfer_plan"
+expected_modes = ["public_transport", "district_vehicle"]

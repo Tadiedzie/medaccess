@@ -1,0 +1,11 @@
+id,name,pack_description,weight_kg_per_pack,ven,cold_chain,seasonal,source
+al,Artemether-lumefantrine 20/120 mg,treatment pack of 24 tablets,0.03,V,false,true,illustrative
+rdt,Malaria rapid diagnostic test,kit of 25 tests,0.4,E,false,true,illustrative
+amox,Amoxicillin 250 mg dispersible,pack of 100 tablets,0.1,V,false,false,illustrative
+para,Paracetamol 500 mg,"tin of 1,000 tablets",0.7,N,false,false,illustrative
+ors,ORS and zinc co-pack,co-pack,0.05,V,false,false,illustrative
+oxy,Oxytocin 10 IU injection,box of 10 ampoules,0.08,V,true,false,illustrative
+tld,Tenofovir/lamivudine/dolutegravir (TLD),bottle of 30 tablets,0.06,V,false,false,illustrative
+rhze,RHZE (TB first line),blister pack of 28 tablets,0.05,V,false,false,illustrative
+amlo,Amlodipine 5 mg,bottle of 100 tablets,0.05,E,false,false,illustrative
+metf,Metformin 500 mg,bottle of 100 tablets,0.08,E,false,false,illustrative

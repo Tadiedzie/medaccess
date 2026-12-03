@@ -1,0 +1,8 @@
+a,b,distance_km,road_type,kombi_route
+store,market,12,tarred,true
+store,mine_road,35,gravel,true
+store,hilltop,60,gravel,false
+store,valley,22,gravel,true
+store,river_crossing,28,seasonal,false
+market,mine_road,40,gravel,true
+valley,river_crossing,8,footpath,false

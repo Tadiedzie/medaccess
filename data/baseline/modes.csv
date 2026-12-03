@@ -1,0 +1,4 @@
+id,name,motorised,road_types,speed_kmh,wait_hours_per_leg,max_load_kg,cost_usd_fixed,cost_usd_per_km,reliability,cold_chain_capable,source
+district_vehicle,District vehicle,true,gravel;seasonal;tarred,40,0.5,,0,0.35,0.5,true,illustrative
+public_transport,Staff on public transport,true,gravel;tarred,35,1.5,20,0,0.06,0.9,false,illustrative
+informal,"Informal (bicycle, motorbike or scotch cart)",false,footpath;gravel;seasonal;tarred,8,0.5,10,5,0,0.6,false,illustrative

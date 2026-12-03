@@ -1,0 +1,40 @@
+{
+  "shortages": [
+    {
+      "facility": "river_crossing",
+      "medicine": "oxy",
+      "days_until_stockout": 11.29,
+      "projected_stockout_date": "2027-01-26",
+      "status": "at_emergency_order_point",
+      "quantity_needed": 5
+    }
+  ],
+  "target": {
+    "amc": 2.2826,
+    "estimated_stock_today": 0.8587,
+    "expected_resupply_date": "2027-03-08"
+  },
+  "donors": {
+    "store": {
+      "surplus": 11,
+      "borrowing": 0,
+      "short_dated": 0
+    },
+    "market": {
+      "surplus": 6,
+      "borrowing": 19,
+      "short_dated": 0
+    },
+    "valley": {
+      "surplus": 0,
+      "borrowing": 4,
+      "short_dated": 0
+    },
+    "mine_road": {
+      "surplus": 0,
+      "borrowing": 3,
+      "short_dated": 0
+    }
+  },
+  "in_time_options": []
+}
