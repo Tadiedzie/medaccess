@@ -22,6 +22,8 @@ python -m venv .venv
 pip install -e ".[dev]"
 ```
 
+On Windows, clone into a short folder path (for example `C:\code\medaccess`). Windows limits file paths to 260 characters by default, and a very deep folder can make `pip install` fail.
+
 **1. No API key: see the district and watch a recorded agent run**
 
 ```bash

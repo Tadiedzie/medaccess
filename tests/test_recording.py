@@ -48,7 +48,7 @@ def test_recording_has_the_run_in_order(tmp_path):
 
 
 def test_recording_holds_no_secrets(tmp_path, monkeypatch):
-    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-ant-test-secret-value")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-" + "ant-" + "test-fake-value")  # built from parts: no key-shaped text in the repo
     text = record(tmp_path).read_text(encoding="utf-8")
     assert "sk-ant" not in text
     assert "x-api-key" not in text.lower()
