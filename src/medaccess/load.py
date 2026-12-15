@@ -37,7 +37,8 @@ FILES = {
 
 
 def _rows(folder: Path, key: str) -> list[dict[str, str]]:
-    with open(folder / FILES[key], newline="", encoding="utf-8") as fh:
+    # utf-8-sig: spreadsheet programs that save "CSV UTF-8" put a byte-order mark first.
+    with open(folder / FILES[key], newline="", encoding="utf-8-sig") as fh:
         return list(csv.DictReader(fh))
 
 

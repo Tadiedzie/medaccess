@@ -29,6 +29,7 @@ On Windows, clone into a short folder path (for example `C:\code\medaccess`). Wi
 ```bash
 medaccess status                              # stock status table, no AI
 medaccess status --scenario river-cutoff      # the rains cut a clinic off
+medaccess check                               # checks the district's data files, no AI
 medaccess replay recordings/oxytocin-cutoff.json
 ```
 
@@ -69,6 +70,18 @@ Each scenario is a small override of the baseline district (`scenarios/*.toml`).
 | `vehicle-cancelled` | Hilltop short of TLD; the planned vehicle trip is cancelled | Partial transfer plus Escalation |
 | `short-dated` | Market holds amoxicillin it can't use before expiry | Moves the short-dated stock first |
 
+## Use your own district
+
+Demo District is a folder of spreadsheet files (CSV). To run medaccess on your own clinics, copy that folder, fill in your own rows, and check them:
+
+```bash
+medaccess check districts/my-district
+```
+
+The checker lists every problem with its file, row and column, in plain words. It catches what spreadsheet programs do to data, such as a date saved as `31/12/2026`, and what would quietly weaken a forecast, such as a clinic with no usage history.
+
+**[`docs/your-district.md`](docs/your-district.md) is the full guide**: the steps, what goes in every column, and what to update each month. No patient data is needed.
+
 ## How it works
 
 ```
@@ -94,6 +107,7 @@ Each scenario is a small override of the baseline district (`scenarios/*.toml`).
 
   It refers to transport options by id, so it can't invent a date or a cost. `submit_proposal` runs the plan checker and sends any errors back for the agent to fix.
 - **The CLI** (`rich` and `typer`) shows the status table, the agent's steps and each proposal, and asks the District Pharmacy Manager to decide.
+- **The district checker** (`medaccess check`) sits beside the core and changes none of its rules. It reads the same files and reports what the rules would make of them.
 
 Terms such as AMC, Surplus, Borrowing, Transport option and Escalation are defined in [`GLOSSARY.md`](GLOSSARY.md). The design decisions are in [`docs/spec.md`](docs/spec.md).
 
@@ -114,6 +128,7 @@ This is a demo on synthetic data. Not yet built:
 - Combining two pickups into one vehicle trip. Each transfer is costed as its own trip.
 - The district hospital as a facility that uses up stock, a seasonal uplift for malaria forecasts, and tracking individual batches.
 - Live integrations (eLMIS, DHIS2) and actually sending documents.
+- Reading an `.xlsx` workbook directly, and more than three modes of transport. The other limits on your own data are listed in [`docs/your-district.md`](docs/your-district.md#what-this-version-cant-do-yet).
 
 ## License
 

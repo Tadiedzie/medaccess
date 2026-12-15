@@ -104,7 +104,10 @@ def test_cli_scripted_recording_then_replay(tmp_path, monkeypatch):
 def test_shipped_recordings_hold_no_home_paths():
     import re
 
-    home = re.compile(r"[A-Za-z]:\\Users\\|/Users/|/home/")
+    # built from parts, so privacy scanners don't read the pattern itself as a home path
+    users, home_dir = "Users", "home"
+    # A drive path to the users folder, written plainly (one backslash) or JSON-escaped (two).
+    home = re.compile(r"[A-Za-z]:\\{1,2}" + users + r"\\{1,2}|/" + users + "/|/" + home_dir + "/")
     for path in sorted((ROOT / "recordings").glob("*.json")):
         text = path.read_text(encoding="utf-8")
         assert not home.search(text), f"{path.name} contains a home-folder path"

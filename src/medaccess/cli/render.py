@@ -169,3 +169,44 @@ def summary(console: Console, decisions: list[dict], run_dir: str | None) -> Non
     console.print(table)
     if run_dir:
         console.print(f"Decision log and draft documents: [bold]{run_dir}[/bold]  [dim](nothing was sent)[/dim]")
+
+
+def check_report(console: Console, report) -> None:
+    """The result of `medaccess check`: every problem, grouped by file."""
+    by_file: dict[str, list] = {}
+    for problem in report.problems:
+        by_file.setdefault(problem.file, []).append(problem)
+    for file, problems in by_file.items():
+        console.print(Text(file or "The folder", style="bold"))
+        grid = Table.grid(padding=(0, 1))
+        grid.add_column(no_wrap=True)
+        grid.add_column()
+        for problem in problems:
+            label = Text(f"  {problem.severity}", style="bold red" if problem.severity == "error" else "yellow")
+            where = problem.where()
+            grid.add_row(label, Text(f"{where}: {problem.message}" if where else problem.message))
+        console.print(grid)
+        console.print()
+
+    def count(n: int, word: str) -> str:
+        return f"{n} {word}" + ("" if n == 1 else "s")
+
+    errors, warnings = len(report.errors), len(report.warnings)
+    if errors:
+        found = count(errors, "error") + (f" and {count(warnings, 'warning')}" if warnings else "")
+        console.print(Text(f"{found}. Fix the errors, then check again.", style="bold red"))
+        return
+    if warnings:
+        console.print(Text(f"No errors, {count(warnings, 'warning')}. The app can run; read the warnings first.", style="yellow"))
+    else:
+        console.print(Text("No problems found.", style="green"))
+    s = report.summary
+    if s is not None:
+        console.print(
+            Text(
+                f"{s.name} on {s.demo_date:%d %B %Y}: {count(s.clinics, 'clinic')} and the District store, "
+                f"{count(s.medicines, 'medicine')}, {count(s.readings, 'stock reading')}, "
+                f"{count(s.projected_stockouts, 'projected stock-out')}.",
+                style="dim",
+            )
+        )

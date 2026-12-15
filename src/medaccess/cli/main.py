@@ -62,6 +62,32 @@ def status(
 
 
 @app.command()
+def check(
+    folder: Path = typer.Argument(
+        None, help="The district folder to check. Default: the baseline_dir folder set in config.toml."
+    ),
+) -> None:
+    """Check a district's spreadsheet files and list every problem found (no AI)."""
+    from ..check import check_district
+    from . import render
+
+    config = load_config()
+    configured = config.path(config.data.baseline_dir)
+    target = folder or configured
+    console.print("Checking", str(target), style="bold", markup=False)
+    console.print()
+    report = check_district(target, config)
+    render.check_report(console, report)
+    if not report.ok:
+        raise typer.Exit(1)
+    if target.resolve() != configured.resolve():
+        console.print(
+            "[dim]To run the app on this folder, point baseline_dir in config.toml at it "
+            "(see docs/your-district.md).[/dim]"
+        )
+
+
+@app.command()
 def run(
     scenario: str = typer.Option("baseline", "--scenario", "-s", help="Scenario to run (see `medaccess scenarios`)."),
     model: str = typer.Option(None, "--model", help="Override the model in config.toml."),
